@@ -21,9 +21,6 @@
 
 ---
 
-## `> SYSTEM.INIT()`
-
-
 ## `> ABOUT_ME.exe`
 Olá! Eu sou a Beatriz Guerra, estudante de Engenharia da Computação e apaixonada por tecnologia, desenvolvimento de software e
 inovação. Minha jornada na programação começou pelo desenvolvimento web, onde descobri o quanto gosto de transformar ideias em
@@ -32,41 +29,74 @@ estudos de React, Java, bancos de dados e desenvolvimento Full Stack. Gosto de a
 resolver problemas, experimentar tecnologias e transformar conhecimento em algo que possa ser utilizado de verdade.
 Meu objetivo é evoluir constantemente como desenvolvedora e construir soluções que unam tecnologia, criatividade e propósito.
 
-```YAML
 
-name: Beatriz Guerra
-education: Computer Engineering
 
-focus:
-- Web Development
-- Front-end
-- Full Stack
-- Software Development
+<h3 align="left">
+  <code> > TECH_STACK.load()</code>
+</h3>
 
-currently_learning:
-- React
-- Java
-- APIs
-- Databases
-- Software Engineering
+<hr>
 
-mindset: "Learn. Build. Improve. Repeat."
+<h4 align="left">LANGUAGES</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,js,html,css,c&theme=dark" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" />
+</p>
+
+<h4 align="left">FRAMEWORKS & LIBRARIES</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=django,react&theme=dark" />
+</p>
+
+<h4 align="left">DATABASES</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" />
+</p>
+
+<h4 align="left">TOOLS & ENVIRONMENT</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman&theme=dark" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+</p>
+
+<hr>
+
+---
+
+## `> ARCHITECTURE.modules`
+
+```mermaid
+flowchart TD
+    A["USER INTERFACE<br/>HTML5 · CSS3 · JavaScript · React"]
+
+    B["BACKEND & LOGIC<br/>Python · Java · Django"]
+
+    C["DATABASE LAYER<br/>SQL · MySQL · PostgreSQL · SQLite"]
+
+    D["DATA ANALYTICS<br/>Power BI"]
+
+    E["DEVELOPMENT ENVIRONMENT<br/>Git · GitHub · VS Code · Linux · Postman"]
+
+    A --> B
+    B --> C
+    C --> D
+
+    E -.-> A
+    E -.-> B
+    E -.-> C
+
+    classDef frontend fill:#241b30,stroke:#C084FC,color:#ffffff
+    classDef backend fill:#29213b,stroke:#9D65C9,color:#ffffff
+    classDef database fill:#1d2935,stroke:#579DDB,color:#ffffff
+    classDef analytics fill:#39351b,stroke:#F2C811,color:#ffffff
+    classDef tools fill:#252525,stroke:#888888,color:#ffffff
+
+    class A frontend
+    class B backend
+    class C database
+    class D analytics
+    class E tools
 ```
-
-## > TECH_STACK --scan
-
-### LANGUAGES, FRAMEWORKS & DEVELOPMENT TOOLS
-
-| TECHNOLOGY | STATUS |
-|:---|:---:|
-| 🌐 HTML5 | 🟢 ACTIVE |
-| 🎨 CSS3 | 🟢 ACTIVE |
-| ⚡ JavaScript | 🟢 ACTIVE |
-| ⚛️ React | 🟡 LEARNING |
-| ☕ Java | 🟡 LEARNING |
-| 🗄️ SQL / Databases | 🟡 LEARNING |
-| 🔧 Git & GitHub | 🟢 ACTIVE |
-| 🖥️ VS Code | 🟢 ACTIVE |
 
 ---
 
@@ -126,9 +156,9 @@ Next objective:
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=BeeaGuerra&bg_color=0D1117&color=9D65C9&line=9D65C9&point=FFFFFF&area=true&hide_border=true"
+    src="https://github-readme-stats.vercel.app/api?username=BeeaGuerra&show_icons=true&theme=radical&bg_color=0D1117&title_color=9D65C9&icon_color=9D65C9&text_color=FFFFFF&hide_border=true"
     width="100%"
-    alt="GitHub Activity Graph"
+    alt="GitHub Stats Alternative"
   />
 </p>
 
@@ -136,7 +166,7 @@ Next objective:
 
 <p align="center">
   <img
-    src="https://github-profile-trophy.vercel.app/?username=BeeaGuerra&theme=discord&no-frame=true&no-bg=true&margin-w=4&column=4"
+    src="https://github-profile-trophy.vercel.app/?username=BeeaGuerra&theme=radical&no-frame=true&column=4"
     width="100%"
     alt="GitHub Trophies"
   />
