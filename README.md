@@ -45,7 +45,7 @@ Meu objetivo é evoluir constantemente como desenvolvedora e construir soluçõe
 
 <h4 align="left">FRAMEWORKS & LIBRARIES</h4>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=django,react&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" />
 </p>
 
 <h4 align="left">DATABASES</h4>
@@ -55,7 +55,7 @@ Meu objetivo é evoluir constantemente como desenvolvedora e construir soluçõe
 
 <h4 align="left">TOOLS & ENVIRONMENT</h4>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
 </p>
 
@@ -69,13 +69,13 @@ Meu objetivo é evoluir constantemente como desenvolvedora e construir soluçõe
 flowchart TD
     A["USER INTERFACE<br/>HTML5 · CSS3 · JavaScript · React"]
 
-    B["BACKEND & LOGIC<br/>Python · Java · Django"]
+    B["BACKEND & LOGIC<br/>Python · Java"]
 
     C["DATABASE LAYER<br/>SQL · MySQL · PostgreSQL · SQLite"]
 
     D["DATA ANALYTICS<br/>Power BI"]
 
-    E["DEVELOPMENT ENVIRONMENT<br/>Git · GitHub · VS Code · Linux · Postman"]
+    E["DEVELOPMENT ENVIRONMENT<br/>Git · GitHub · VS Code"]
 
     A --> B
     B --> C
@@ -190,6 +190,12 @@ Next objective:
   <a href="https://github.com/BeeaGuerra">
     <img src="https://img.shields.io/badge/GitHub-BeeaGuerra-9D65C9?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+  <a href="https://www.linkedin.com/in/beatrizpereiraguerra" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Beatriz%20Guerra-9D65C9?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:beapereiraguerra@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contato-9D65C9?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
 <p align="center">
@@ -208,6 +214,6 @@ Next objective:
 </p>
 
 <!--
-**BeeaGuerra/BeeaGuerra** is my special repository
-because this README appears on my GitHub profile.
+**BeeaGuerra/BeeaGuerra** is my special repository.
+This README appears on my GitHub profile.
 -->
