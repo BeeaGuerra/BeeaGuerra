@@ -118,6 +118,15 @@ Novos projetos estão sendo desenvolvidos enquanto amplio meus conhecimentos em 
 
 ---
 
+## `> 🔥 CONTRIBUTION_STREAK`
+
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=BeeaGuerra&theme=midnight-purple&hide_border=true&background=0D1117&ring=9D65C9&fire=9D65C9&currStreakLabel=9D65C9"
+    alt="GitHub Contribution Streak"
+  />
+</p>
+
 ## `> CURRENT_MISSION.sh`
 
 ```bash
@@ -129,8 +138,8 @@ $ ./current-mission.sh
 > Master React ..................... [IN PROGRESS]
 > Build Full-Stack projects ........ [IN PROGRESS]
 > Improve Git & GitHub ............. [OK]
-> Learn APIs ....................... [IN PROGRESS]
-> Expand database knowledge ........ [IN PROGRESS]
+> Learn APIs ....................... [OK]
+> Expand database knowledge ........ [OK]
 > Build professional experience .... [IN PROGRESS]
 
 MISSION STATUS: RUNNING...
