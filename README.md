@@ -141,26 +141,6 @@ Next objective:
 
 ---
 
-## `> 📊 ACTIVITY_GRAPH`
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=BeeaGuerra&show_icons=true&theme=radical&bg_color=0D1117&title_color=9D65C9&icon_color=9D65C9&text_color=FFFFFF&hide_border=true"
-    width="100%"
-    alt="GitHub Stats Alternative"
-  />
-</p>
-
-### 🏆 TROPHIES --unlock
-
-<p align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=BeeaGuerra&theme=radical&no-frame=true&column=4"
-    width="100%"
-    alt="GitHub Trophies"
-  />
-</p>
-
 ### 🧊 CONTRIBUTION_MATRIX --3D
 
 <p align="center">
